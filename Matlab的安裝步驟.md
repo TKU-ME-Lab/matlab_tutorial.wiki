@@ -1,11 +1,1 @@
-在Matlab的官網內部下方，點選 "Download now"
-
-檢查校園許可證，點選 "Check for campus license"
-
-在大學 (University) 處，輸入 "Tamkung University"
-
-Email處，輸入個人在淡江大學Webmail郵件系統的Email地址  [淡江大學Webmail郵件系統](https://www.mathworks.com/academia/tah-support-program/eligibility/index.html)
-
-驗證完成後，在檢查校園許可證下方，輸入驗證後的Email地址
-
-進入到下載點，點選即可下載。
+詳請請見[Matlab_淡江大學-單機版安裝說明](https://github.com/TKU-ME-Lab/opencv_tutorial/blob/master/Matlab/MATLAB_%E6%B7%A1%E6%B1%9F%E5%A4%A7%E5%AD%B8-%E5%96%AE%E6%A9%9F%E7%89%88%E5%AE%89%E8%A3%9D%E8%AA%AA%E6%98%8E_20140721%E4%BF%AE%E8%A8%82.pdf)

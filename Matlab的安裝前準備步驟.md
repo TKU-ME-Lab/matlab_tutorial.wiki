@@ -4,4 +4,4 @@ MATLAB 已成為各種動態系統模擬、數位訊號處理、科學計算、�
 
 * 0.1 [Matlab的官網](https://www.mathworks.com/)
 
-此安裝路徑為淡江校園授權，需在淡江校園網域中執行，可參考 [學生版校園授權軟體伺服站](http://www.ipcedu.tku.edu.tw/server-stu.htm)
+另安裝路徑為淡江校園授權，需在淡江校園網域中執行，可參考 [學生版校園授權軟體伺服站](http://www.ipcedu.tku.edu.tw/server-stu.htm)

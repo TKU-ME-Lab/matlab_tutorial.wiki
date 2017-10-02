@@ -4,4 +4,4 @@
 
 在大學 (University) 處，輸入 "Tamkung University"
 
-Email處，輸入淡江大學Webmail郵件系統的Email  [淡江大學Webmail郵件系統](https://www.mathworks.com/academia/tah-support-program/eligibility/index.html)
+Email處，輸入個人在淡江大學Webmail郵件系統的Email地址  [淡江大學Webmail郵件系統](https://www.mathworks.com/academia/tah-support-program/eligibility/index.html)

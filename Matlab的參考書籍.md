@@ -1,1 +1,1 @@
-目前使用[Matlab程式設計](http://books.gotop.com.tw/v_AEL013900)
+目前使用[Matlab程式設計(入門篇)](http://books.gotop.com.tw/v_AEL013900)的課本為參考資料

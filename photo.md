@@ -1,0 +1,1 @@
+![](http://www.gotop.com.tw/waweb2004/home/book_image.aspx?img=AEL011100.jpg)

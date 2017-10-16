@@ -6,6 +6,6 @@
 
 * 1.1 [使用變數與運算](https://github.com/TKU-ME-Lab/matlab_tutorial/wiki/%E4%BD%BF%E7%94%A8%E8%AE%8A%E6%95%B8%E8%88%87%E9%81%8B%E7%AE%97)
 * 1.2 [向量與矩陣](https://github.com/TKU-ME-Lab/matlab_tutorial/wiki/%E5%90%91%E9%87%8F%E8%88%87%E7%9F%A9%E9%99%A3)
-* 1.3 [常用數學函數]
+* 1.3 [常用數學函數](https://github.com/TKU-ME-Lab/matlab_tutorial/wiki/1.3-%E5%B8%B8%E7%94%A8%E6%95%B8%E5%AD%B8%E5%87%BD%E6%95%B8)
 * 1.4 [程式流程控制]
 

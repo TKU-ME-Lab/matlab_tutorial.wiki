@@ -1,5 +1,5 @@
 ### Chapter 0 安裝Matlab
-* 0.0 [Matlab的參考書籍](https://github.com/TKU-ME-Lab/matlab_tutorial/wiki/Matlab%E7%9A%84%E5%8F%83%E8%80%83%E6%9B%B8%E7%B1%8D)
+* 0.0 [Matlab的參考書籍](https://github.com/TKU-ME-Lab/matlab_tutorial/wiki/0.0-Matlab%E7%9A%84%E5%8F%83%E8%80%83%E6%9B%B8%E7%B1%8D)
 * 0.1 [Matlab的安裝步驟](https://github.com/TKU-ME-Lab/matlab_tutorial/wiki/Matlab%E7%9A%84%E5%AE%89%E8%A3%9D%E6%AD%A5%E9%A9%9F)
 
 ### Chapter 1 Matlab基本運算

@@ -10,4 +10,8 @@
 * 1.4 [程式流程控制](https://github.com/TKU-ME-Lab/matlab_tutorial/wiki/1.4-%E7%A8%8B%E5%BC%8F%E6%B5%81%E7%A8%8B%E6%8E%A7%E5%88%B6)
 * 1.5 [M檔案](https://github.com/TKU-ME-Lab/matlab_tutorial/wiki/1.5-M%E6%AA%94%E6%A1%88)
 
-### Chapter 2 基本二維繪圖指令
+### Chapter 2 二維平面繪圖
+
+* 2.1 [基本的二為平面繪圖指令]
+* 2.2 [圖形的控制]
+* 2.3 [圖軸的控制]

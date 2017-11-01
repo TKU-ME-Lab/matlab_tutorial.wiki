@@ -13,5 +13,5 @@
 ### Chapter 2 二維平面繪圖
 
 * 2.1 [基本的二維平面繪圖指令](https://github.com/TKU-ME-Lab/matlab_tutorial/wiki/2.1-%E5%9F%BA%E6%9C%AC%E7%9A%84%E4%BA%8C%E7%B6%AD%E5%B9%B3%E9%9D%A2%E7%B9%AA%E5%9C%96%E6%8C%87%E4%BB%A4)
-* 2.2 [圖形的控制]
+* 2.2 [圖形的控制](https://github.com/TKU-ME-Lab/matlab_tutorial/wiki/2.2-%E5%9C%96%E5%BD%A2%E7%9A%84%E6%8E%A7%E5%88%B6)
 * 2.3 [圖軸的控制]

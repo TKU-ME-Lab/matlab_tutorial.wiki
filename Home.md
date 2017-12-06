@@ -16,3 +16,8 @@
 * 2.2 [圖形的控制](https://github.com/TKU-ME-Lab/matlab_tutorial/wiki/2.2-%E5%9C%96%E5%BD%A2%E7%9A%84%E6%8E%A7%E5%88%B6)
 * 2.3 [圖軸的控制](https://github.com/TKU-ME-Lab/matlab_tutorial/wiki/2.3-%E5%9C%96%E8%BB%B8%E7%9A%84%E6%8E%A7%E5%88%B6)
 * 2.4 [說明文字](https://github.com/TKU-ME-Lab/matlab_tutorial/wiki/2.4-%E8%AA%AA%E6%98%8E%E6%96%87%E5%AD%97)
+
+### Chapter 3 陣列
+* 3.1 [多維陣列]()
+* 3.2 [異質陣列]()
+* 3.3 [結構陣列]()

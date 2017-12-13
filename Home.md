@@ -23,5 +23,5 @@
 * 3.3 [結構陣列](https://github.com/TKU-ME-Lab/matlab_tutorial/wiki/3.3-%E7%B5%90%E6%A7%8B%E9%99%A3%E5%88%97)
 
 ### Chapter 4 程式流程
-* 4.1 [if-else條件指令]()
-* 4.1 [switch-case條件指令](https://github.com/TKU-ME-Lab/matlab_tutorial/wiki/4.2-switch-case%E6%A2%9D%E4%BB%B6%E6%8C%87%E4%BB%A4)
+* 4.1 [if-else條件指令](https://github.com/TKU-ME-Lab/matlab_tutorial/wiki/4.1-if-else%E6%A2%9D%E4%BB%B6%E6%8C%87%E4%BB%A4)
+* 4.2 [switch-case條件指令](https://github.com/TKU-ME-Lab/matlab_tutorial/wiki/4.2-switch-case%E6%A2%9D%E4%BB%B6%E6%8C%87%E4%BB%A4)

@@ -23,4 +23,4 @@
 * 3.3 [結構陣列](https://github.com/TKU-ME-Lab/matlab_tutorial/wiki/3.3-%E7%B5%90%E6%A7%8B%E9%99%A3%E5%88%97)
 
 ### Chapter 4 程式流程
-* 4.1 [條件指令]()
+* 4.1 [if-else條件指令]()

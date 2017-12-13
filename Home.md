@@ -19,5 +19,5 @@
 
 ### Chapter 3 陣列
 * 3.1 [多維陣列](https://github.com/TKU-ME-Lab/matlab_tutorial/wiki/3.1-%E5%A4%9A%E7%B6%AD%E9%99%A3%E5%88%97)
-* 3.2 [異質陣列]()
+* 3.2 [異質陣列](https://github.com/TKU-ME-Lab/matlab_tutorial/wiki/3.2-%E7%95%B0%E8%B3%AA%E9%99%A3%E5%88%97)
 * 3.3 [結構陣列]()

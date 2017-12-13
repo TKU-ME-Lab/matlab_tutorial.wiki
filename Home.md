@@ -24,3 +24,4 @@
 
 ### Chapter 4 程式流程
 * 4.1 [if-else條件指令]()
+* 4.1 [switch-case條件指令](https://github.com/TKU-ME-Lab/matlab_tutorial/wiki/4.2-switch-case%E6%A2%9D%E4%BB%B6%E6%8C%87%E4%BB%A4)
